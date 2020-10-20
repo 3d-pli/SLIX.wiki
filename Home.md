@@ -21,3 +21,6 @@
   - [Example](./generation-of-parameter-maps/#example-1)
   - [Resulting Parameter Maps](./generation-of-parameter-maps/#resulting-parameter-maps)
 - [Performance Metrics](./performance-metrics)
+- [API documentation](./API-documentation/index.md)
+  - [toolbox.py](./API-documentation/toolbox.md)
+  - [visualization.py](./API-documentation/visualization.md)
