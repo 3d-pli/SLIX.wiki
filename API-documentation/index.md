@@ -3,5 +3,5 @@ Module SLIX
 
 Sub-modules
 -----------
-* SLIX.toolbox
-* SLIX.visualization
+* [SLIX.toolbox](./toolbox)
+* [SLIX.visualization](./visualization)
