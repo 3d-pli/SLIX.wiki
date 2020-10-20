@@ -10,7 +10,7 @@
   - [SLI Measurement](./introduction/#sli-measurement)
   - [SLI Profiles](./introduction/#sli-profiles)
   - [Parameter Maps](./introduction/#parameter-maps)
-- [Installation of SLIX](./installation-of-slix)
+- [Installation of SLIX](./installation)
 - [Evaluation of SLI Profiles](./evaluation-of-sli-profiles)
   - [Required Arguments](./evaluation-of-sli-profiles/#required-arguments)
   - [Optional Arguments](./evaluation-of-sli-profiles#optional-arguments)
