@@ -21,6 +21,7 @@
   - [Example](./generation/#example)
   - [Resulting Parameter Maps](./generation/#resulting-parameter-maps)
 - [Performance Metrics](./performance)
+- [Tutorial](./tutorial)
 - [API documentation](./index)
   - [toolbox.py](./toolbox)
   - [visualization.py](./visualization)
