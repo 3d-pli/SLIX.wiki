@@ -1,4 +1,4 @@
- ## Generation of Parameter Maps
+## Generation of Parameter Maps
 
 `SLIXParameterGenerator` allows the generation of different parameter maps from an SLI image stack.
 
