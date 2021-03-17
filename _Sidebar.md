@@ -17,3 +17,6 @@
 - [API documentation](./index)
   - [toolbox.py](./toolbox)
   - [visualization.py](./visualization)
+  - [io.py](./io)
+  - [SLIX_CPU/toolbox.py](./cpu_toolbox)
+  - [SLIX_GPU/toolbox.py](./gpu_toolbox)
